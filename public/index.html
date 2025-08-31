@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Himanshu Verma | Portfolio</title>
+    <link rel="stylesheet" href="./dist/output.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        crossorigin="anonymous" />
+</head>
+
+<body class="bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 text-white font-sans scroll-smooth">
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50 backdrop-blur bg-slate-900/60 border-b border-white/10">
+        <nav class="max-w-6xl mx-auto flex justify-between items-center py-4 px-6">
+            <h1 class="text-xl font-bold gradient-text">Himanshu Verma</h1>
+            <ul class="hidden md:flex space-x-6">
+                <li><a href="#about" class="hover:text-purple-400">About</a></li>
+                <li><a href="#skills" class="hover:text-purple-400">Skills</a></li>
+                <li><a href="#experience" class="hover:text-purple-400">Experience</a></li>
+                <li><a href="#projects" class="hover:text-purple-400">Projects</a></li>
+                <li><a href="#certs" class="hover:text-purple-400">Certifications</a></li>
+                <li><a href="#contact" class="hover:text-purple-400">Contact</a></li>
+                <li><a href="Resume.pdf"
+                        class="px-3 py-1 rounded-full bg-purple-600 hover:bg-purple-500 transition">Resume</a></li>
+            </ul>
+            <button id="menuBtn" class="md:hidden text-2xl"><i class="fa fa-bars"></i></button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden flex flex-col items-center bg-slate-900/90 py-6 space-y-4">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#certs">Certifications</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="min-h-screen flex flex-col md:flex-row items-center justify-center gap-10 px-6">
+        <!-- Text Content -->
+        <div class="space-y-6 max-w-2xl animate-fadeInUp">
+            <p class="text-sm uppercase tracking-widest text-gray-400">MERN Stack Developer | Java DSA Enthusiast</p>
+
+            <h1 class="text-4xl sm:text-5xl font-bold leading-tight">
+                Hi, I'm <span class="gradient-text">Himanshu Verma</span> 👋
+            </h1>
+
+            <p class="text-gray-300 leading-relaxed">
+                I am a <b>B.Tech Computer Science student</b> deeply passionate about
+                <b>Full Stack Web Development</b> and <b>Data Structures & Algorithms (DSA) with Java</b>.
+                <br><br>
+                My technical expertise lies in the <b>MERN stack</b> (MongoDB, Express.js, React, Node.js), where I
+                design
+                responsive and scalable web applications. On the backend, I work with <b>REST APIs, JWT
+                    Authentication,</b> and
+                efficient database design.
+                <br><br>
+                Alongside web development, I practice <b>problem-solving in Java</b> to strengthen my algorithmic and
+                coding
+                skills. I also bring experience with <b>SQL, C, and C++</b> to support my development journey.
+                <br><br>
+                Through internships at <b>Codsoft</b>, <b>CodeCraft</b>, and <b>CodeVeda</b>, I have gained practical
+                exposure to
+                building real-world applications and collaborating in agile teams. My projects include an
+                <b>E-commerce Dashboard</b>, a <b>Real-time Messaging App</b>, an <b>Online Compiler</b>, and a <b>News
+                    Application</b>.
+                <br><br>
+                I hold certifications in <b>SQL (Scaler)</b> and <b>Cloud Computing (Simplilearn)</b>, which further
+                complement
+                my technical expertise. My ultimate goal is to grow into a proficient <b>Software Development Engineer
+                    (SDE)</b>
+                while continuously learning and contributing to impactful projects 🚀
+            </p>
+
+            <div class="flex flex-wrap gap-3 pt-2">
+                <a href="#projects" class="px-5 py-2 rounded-full bg-purple-600 hover:bg-purple-500">View Projects</a>
+                <a href="Resume.pdf" class="px-5 py-2 rounded-full bg-white/10 hover:bg-white/20">Resume</a>
+                <a href="mailto:vhimanshu0817@gmail.com"
+                    class="px-5 py-2 rounded-full bg-white/10 hover:bg-white/20">Contact Me</a>
+            </div>
+        </div>
+
+        <!-- Profile Image -->
+        <div class="relative">
+            <div class="size-100 rounded-full border-4 border-purple-500 shadow-lg overflow-hidden animate-float">
+                <img src="./me3.png" alt="Himanshu Verma" class="object-cover w-full h-full" />
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="py-20 max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-6 text-purple-400">About Me</h2>
+        <div class="card leading-relaxed text-gray-300">
+            <p>
+                I am <b>Himanshu Verma</b>, a <b>B.Tech Computer Science student</b> passionate about
+                <b>Full Stack Web Development</b> and <b>Data Structures & Algorithms (Java)</b>.
+                Skilled in the <b>MERN stack</b>, I enjoy building responsive web apps, secure APIs,
+                and scalable solutions.
+            </p>
+            <p class="mt-3">
+                With experience from internships at <b>Codsoft, CodeCraft, and CodeVeda</b>, I have
+                worked on projects like an <b>E-commerce Dashboard</b>, <b>Real-time Chat App</b>,
+                and <b>Online Compiler</b>. I also hold certifications in <b>SQL (Scaler)</b> and
+                <b>Cloud Computing (Simplilearn)</b>.
+            </p>
+            <p class="mt-3">
+                My goal is to grow into a proficient <b>Software Development Engineer (SDE)</b> while
+                exploring <b>AI/ML</b> and contributing to impactful projects 🚀.
+            </p>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-20 bg-white/5 border-y border-white/10">
+        <h2 class="text-3xl font-bold mb-8 text-center text-purple-400">Skills</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto px-6">
+            <div class="card">
+                <h3 class="font-semibold mb-2">Frontend</h3>
+                <p>HTML, CSS, JavaScript, React, Tailwind CSS, Bootstrap</p>
+            </div>
+            <div class="card">
+                <h3 class="font-semibold mb-2">Backend</h3>
+                <p>Node.js, Express.js, MongoDB</p>
+            </div>
+            <div class="card">
+                <h3 class="font-semibold mb-2">Languages</h3>
+                <p>Java, C/C++, SQL</p>
+            </div>
+            <div class="card">
+                <h3 class="font-semibold mb-2">Tools</h3>
+                <p>GitHub, Postman, VS Code</p>
+            </div>
+            <div class="card">
+                <h3 class="font-semibold mb-2">Profession</h3>
+                <p>MERN Stack Development, DSA (Java)</p>
+            </div>
+            <div class="card">
+                <h3 class="font-semibold mb-2">Design</h3>
+                <p>Canva, Draw.io</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="py-20 max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-6 text-purple-400">Experience</h2>
+
+        <div class="relative border-l border-purple-600 pl-6 space-y-10">
+
+            <!-- CodeVeda -->
+            <div class="card relative">
+                <span class="absolute -left-3 top-2 w-6 h-6 rounded-full bg-purple-600 border-2 border-white"></span>
+                <h3 class="font-semibold text-lg">Full Stack Development Intern – <span
+                        class="text-purple-400">CodeVeda</span></h3>
+                <p class="text-sm text-gray-400">Apr 2024 – Jun 2024</p>
+                <p class="text-gray-300 mt-2">Worked on multi-level internship tasks covering backend, frontend,
+                    database integration, and real-time applications.</p>
+                <ul class="list-disc list-inside text-gray-300 mt-2 space-y-1">
+                    <li><b>Level 1:</b>
+                        <ul class="list-disc list-inside ml-5">
+                            <li>Task 1 – Set up complete development environment with Node.js, MongoDB, and React.</li>
+                            <li>Task 2 – Built a simple REST API for CRUD operations.</li>
+                        </ul>
+                    </li>
+                    <li><b>Level 2:</b>
+                        <ul class="list-disc list-inside ml-5">
+                            <li>Task 1 – Designed a frontend React app with reusable components.</li>
+                            <li>Task 2 – Implemented authentication and authorization with JWT.</li>
+                            <li>Task 3 – Integrated MongoDB database with backend APIs.</li>
+                        </ul>
+                    </li>
+                    <li><b>Level 3:</b>
+                        <ul class="list-disc list-inside ml-5">
+                            <li>Task 2 – Built <b>QuickChat</b>: a real-time chat application using React + Socket.io.
+                            </li>
+                            <li>Task 3 – Built <b>MyShopperSite</b>: a MERN-based e-commerce platform with secure login
+                                and product catalog.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- CodeCraft -->
+            <div class="card relative">
+                <span class="absolute -left-3 top-2 w-6 h-6 rounded-full bg-purple-600 border-2 border-white"></span>
+                <h3 class="font-semibold text-lg">Full Stack Development Intern – <span
+                        class="text-purple-400">CodeCraft</span></h3>
+                <p class="text-sm text-gray-400">Feb 2024 – Mar 2024</p>
+                <p class="text-gray-300 mt-2">Focused on secure authentication systems and building an e-commerce
+                    platform during internship tasks.</p>
+                <ul class="list-disc list-inside text-gray-300 mt-2 space-y-1">
+                    <li><b>Task 1 – Secure User Authentication:</b> Implemented login & signup flow using <b>JWT</b>
+                        with password hashing for user security.</li>
+                    <li><b>Task 3 – MyShopper Site:</b> Developed a <b>clothing e-commerce platform</b> with product
+                        browsing, cart, and checkout features using <b>MERN stack</b>.</li>
+                </ul>
+            </div>
+
+            <!-- Codsoft -->
+            <div class="card relative">
+                <span class="absolute -left-3 top-2 w-6 h-6 rounded-full bg-purple-600 border-2 border-white"></span>
+                <h3 class="font-semibold text-lg">Web Development Intern – <span class="text-purple-400">Codsoft</span>
+                </h3>
+                <p class="text-sm text-gray-400">Jan 2024 – Feb 2024</p>
+                <p class="text-gray-300 mt-2">Gained practical exposure by building small-scale projects and
+                    strengthening frontend/backend fundamentals.</p>
+                <ul class="list-disc list-inside text-gray-300 mt-2 space-y-1">
+                    <li>Developed mini projects including <b>Portfolio Website</b>, <b>Landing Page</b>, and <b>Task
+                            Management App</b>.</li>
+                    <li>Enhanced coding practices with <b>JavaScript ES6+</b>, <b>React Hooks</b>, and responsive design
+                        principles.</li>
+                    <li>Worked with GitHub for version control and project collaboration.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-20 max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-6 text-purple-400">Projects</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+
+            <!-- MyShopperSite -->
+            <div class="card">
+                <h3 class="font-semibold text-lg">MyShopperSite (MERN E-commerce)</h3>
+                <ul class="list-disc list-inside text-gray-300 mt-2 space-y-1">
+                    <li>Full-stack e-commerce website built using <b>React, Node.js, Express, MongoDB</b>.</li>
+                    <li>Implemented <b>JWT authentication</b> for secure user login and checkout.</li>
+                    <li>Added features like product filtering, cart management, and order tracking.</li>
+                    <li>Deployed backend APIs on <b>Render</b> and frontend on <b>Vercel</b>.</li>
+                </ul>
+            </div>
+
+            <!-- QuickChat -->
+            <div class="card">
+                <h3 class="font-semibold text-lg">QuickChat (Real-Time Messaging App)</h3>
+                <ul class="list-disc list-inside text-gray-300 mt-2 space-y-1">
+                    <li>Built a real-time chat app using <b>React, Node.js, Express, and Socket.io</b>.</li>
+                    <li>Supports <b>one-to-one messaging</b> with instant updates.</li>
+                    <li>Designed responsive UI with <b>React + Tailwind CSS</b>.</li>
+                    <li>Messages stored securely with <b>MongoDB</b> schema.</li>
+                </ul>
+            </div>
+
+            <!-- Compiler-App -->
+            <div class="card">
+                <h3 class="font-semibold text-lg">Compiler-App (Online Code Editor)</h3>
+                <ul class="list-disc list-inside text-gray-300 mt-2 space-y-1">
+                    <li>Developed an online compiler supporting <b>C++, Java, Python, JavaScript</b>.</li>
+                    <li>Frontend in <b>React</b> with real-time output window.</li>
+                    <li>Backend APIs built in <b>Node.js + Express</b> to execute code.</li>
+                    <li>Integrated secure sandbox environment for code execution.</li>
+                </ul>
+            </div>
+
+            <!-- Admin Dashboard -->
+            <div class="card">
+                <h3 class="font-semibold text-lg">E-commerce Admin Dashboard</h3>
+                <ul class="list-disc list-inside text-gray-300 mt-2 space-y-1">
+                    <li>Interactive dashboard for managing products, users, and orders.</li>
+                    <li>Implemented <b>JWT authentication</b> for secure admin login.</li>
+                    <li>Used <b>React + Bootstrap</b> for UI components.</li>
+                    <li>Features include CRUD operations and analytics charts.</li>
+                </ul>
+            </div>
+
+            <!-- HTML/CSS/JS Mini Projects -->
+            <div class="card">
+                <h3 class="font-semibold text-lg">Mini Projects (HTML, CSS, JavaScript)</h3>
+                <ul class="list-disc list-inside text-gray-300 mt-2 space-y-1">
+                    <li><b>Tic-Tac-Toe:</b> Classic game with simple and responsive design.</li>
+                    <li><b>Rock-Paper-Scissors:</b> Fun logic-based game against computer.</li>
+                    <li><b>Currency Converter:</b> Instant currency conversion with JS logic.</li>
+                    <li><b>Theme Switcher:</b> Dark/Light mode toggle with smooth animations.</li>
+                </ul>
+            </div>
+            <!-- React Mini Projects -->
+            <div class="card">
+                <h3 class="font-semibold text-lg">Mini Projects (React.js)</h3>
+                <ul class="list-disc list-inside text-gray-300 mt-2 space-y-1">
+                    <li><b>NovaNews:</b> Real-time news application fetching live articles via News API with search
+                        &
+                        category filters.</li>
+                    <li><b>Quiz App:</b> Interactive quiz platform with multiple-choice questions, score tracking,
+                        and
+                        instant feedback.</li>
+                </ul>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certs" class="py-20 max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-6 text-purple-400">Certifications</h2>
+
+        <!-- Slider Container -->
+        <div class="relative w-full overflow-hidden">
+            <div id="certSlider" class="flex transition-transform duration-500">
+
+                <!-- Slide 1 -->
+                <div class="min-w-full flex justify-center">
+                    <embed src="./certificates/Himanshu Verma -Codeveda.pdf" type="application/pdf"
+                        class="w-full max-w-4xl h-[500px] rounded-lg shadow-lg bg-white p-2" />
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="min-w-full flex justify-center">
+                    <embed src="./certificates/Certificate-CodeCraft.pdf" type="application/pdf"
+                        class="w-full max-w-4xl h-[500px] rounded-lg shadow-lg bg-white p-2" />
+                </div>
+
+                <!-- Slide 3 (Java – screenshot is PNG, so use <img>) -->
+                <div class="min-w-full flex justify-center">
+                    <img src="./certificates/java.png" alt="Java Certificate"
+                        class="w-full max-w-4xl h-[500px] object-contain rounded-lg shadow-lg bg-white p-2" />
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="min-w-full flex justify-center">
+                    <embed src="./certificates/My typing test.pdf" type="application/pdf"
+                        class="w-full max-w-4xl h-[500px] rounded-lg shadow-lg bg-white p-2" />
+                </div>
+
+                <!-- Slide 5 (SQL – screenshot is PNG, so use <img>) -->
+                <div class="min-w-full flex justify-center">
+                    <img src="./certificates/sql.png" alt="SQL Certificate"
+                        class="w-full max-w-4xl h-[500px] object-contain rounded-lg shadow-lg bg-white p-2" />
+                </div>
+
+                <!-- Slide 6 -->
+                <div class="min-w-full flex justify-center">
+                    <embed src="./certificates/Webinar Certificate_Template - 2025-04-09T125702.582-17.pdf"
+                        type="application/pdf" class="w-full max-w-4xl h-[500px] rounded-lg shadow-lg bg-white p-2" />
+                </div>
+
+                <!-- Slide 7 -->
+                <div class="min-w-full flex justify-center">
+                    <img src="./certificates/GreatStack.png" alt="GreatStack Certificate"
+                        class="w-full max-w-4xl h-[500px] object-contain rounded-lg shadow-lg bg-white p-2" />
+                </div>
+
+                <!-- Slide 8 -->
+                <div class="min-w-full flex justify-center">
+                    <embed src="./certificates/deloitte.pdf" type="application/pdf"
+                        class="w-full max-w-4xl h-[500px] rounded-lg shadow-lg bg-white p-2" />
+                </div>
+
+                <!-- Slide 9 -->
+                <div class="min-w-full flex justify-center">
+                    <embed src="./certificates/Himanshu Verma CRC certificate.pdf" type="application/pdf"
+                        class="w-full max-w-4xl h-[500px] rounded-lg shadow-lg bg-white p-2" />
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <button id="prevBtn"
+                class="absolute left-2 top-1/2 -translate-y-1/2 bg-purple-600 hover:bg-purple-500 text-white px-3 py-2 rounded-full shadow">
+                <i class="fa fa-chevron-left"></i>
+            </button>
+            <button id="nextBtn"
+                class="absolute right-2 top-1/2 -translate-y-1/2 bg-purple-600 hover:bg-purple-500 text-white px-3 py-2 rounded-full shadow">
+                <i class="fa fa-chevron-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-20 bg-white/5 border-t border-white/10 text-center">
+        <h2 class="text-3xl font-bold mb-6 text-purple-400">Contact Me</h2>
+        <p class="text-gray-300 mb-8 max-w-2xl mx-auto">
+            Let's connect! Whether you want to collaborate, discuss opportunities, or just say hello —
+            I’d love to hear from you 🚀
+        </p>
+
+        <div class="flex flex-col sm:flex-row justify-center gap-6 text-lg">
+
+            <!-- Email -->
+            <a href="mailto:vhimanshu0817@gmail.com"
+                class="flex items-center gap-3 px-6 py-3 rounded-full bg-purple-600 hover:bg-purple-500 transition shadow">
+                <i class="fa-solid fa-envelope"></i> vhimanshu0817@gmail.com
+            </a>
+
+            <!-- Phone -->
+            <a href="tel:+919455490934"
+                class="flex items-center gap-3 px-6 py-3 rounded-full bg-white/10 hover:bg-white/20 transition shadow">
+                <i class="fa-solid fa-phone"></i> +91 9455490934
+            </a>
+        </div>
+
+        <!-- Social Links -->
+        <div class="flex justify-center gap-6 mt-8 text-2xl text-gray-400">
+            <a href="https://www.linkedin.com/in/himanshu-verma-82b924297" target="_blank"
+                class="hover:text-purple-400 transition">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/Himanshu-Verma0916" target="_blank" class="hover:text-purple-400 transition">
+                <i class="fa-brands fa-github"></i>
+            </a>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="py-6 text-center text-gray-400 text-sm">
+        © <span id="year"></span> Himanshu Verma. All rights reserved.
+    </footer>
+
+    <script>
+        document.getElementById("menuBtn").addEventListener("click", () => {
+            document.getElementById("mobileMenu").classList.toggle("hidden");
+        });
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+    <!-- transition effect -->
+    <script>
+        // Smooth scroll for all anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener("click", function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute("href"));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: "smooth",
+                        block: "start"
+                    });
+                }
+            });
+        });
+    </script>
+
+
+    <script src="./sliderScript.js"></script>
+</body>
+
+</html>
